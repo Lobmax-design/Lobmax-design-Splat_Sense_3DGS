@@ -1,0 +1,1 @@
+Namespace(data_device='cuda', depths='', eval=False, images='images', model_path='D:/Gaus/Buddha/output_balanced', resolution=2, sh_degree=3, source_path='D:\\Gaus\\Buddha', train_test_exp=False, white_background=False)
